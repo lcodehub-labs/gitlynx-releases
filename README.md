@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://cnb.cool/lcodehub/gitlynx/gitlynx-releases/-/releases"><strong>国内下载 · CNB</strong></a>　·　
-  <a href="https://github.com/1797899698/gitlynx-releases/releases/latest"><strong>GitHub 下载</strong></a>　·　
+  <a href="https://github.com/lcodehub-labs/gitlynx-releases/releases/latest"><strong>GitHub 下载</strong></a>　·　
   <a href="mailto:lcodehub@163.com?subject=GitLynx%20%E5%86%85%E6%B5%8B%E7%94%B3%E8%AF%B7"><strong>申请内测</strong></a>
 </p>
 
@@ -21,7 +21,7 @@
 ## 安装与激活
 
 1. **准备环境**　在 Windows x64 上安装 [Git for Windows](https://git-scm.com/install/windows)。打开终端运行 `git --version`，确认能看到版本号。如果系统缺少 [WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/)，请先安装。
-2. **下载安装包**　打开 [CNB 发布页](https://cnb.cool/lcodehub/gitlynx/gitlynx-releases/-/releases) 或 [GitHub 最新版](https://github.com/1797899698/gitlynx-releases/releases/latest)，展开最新版本的附件，下载文件名以 **`_x64-setup.exe`** 结尾的安装程序。手动安装只需这一个文件。
+2. **下载安装包**　打开 [CNB 发布页](https://cnb.cool/lcodehub/gitlynx/gitlynx-releases/-/releases) 或 [GitHub 最新版](https://github.com/lcodehub-labs/gitlynx-releases/releases/latest)，展开最新版本的附件，下载文件名以 **`_x64-setup.exe`** 结尾的安装程序。手动安装只需这一个文件。
 3. **申请授权**　启动 GitLynx，复制激活页的「本机机器码」。发邮件至 **[lcodehub@163.com](mailto:lcodehub@163.com?subject=GitLynx%20%E5%86%85%E6%B5%8B%E7%94%B3%E8%AF%B7)**，主题写「GitLynx 内测申请」，正文只需粘贴机器码。
 4. **离线激活**　收到授权码后，将它粘贴到「内测授权码」输入框并点击「激活」。授权到期日显示在窗口底栏。需要续期时，点击底栏的「续期」，复制机器码并[发送续期邮件](mailto:lcodehub@163.com?subject=GitLynx%20%E5%86%85%E6%B5%8B%E7%BB%AD%E6%9C%9F)。
 
@@ -52,7 +52,7 @@ AI 默认关闭，日常 Git 操作无需模型服务。使用云端模型前，
 
 ## 问题反馈与功能建议
 
-[CNB Issues](https://cnb.cool/lcodehub/gitlynx/gitlynx-releases/-/issues)　·　[GitHub Issues](https://github.com/1797899698/gitlynx-releases/issues)
+[CNB Issues](https://cnb.cool/lcodehub/gitlynx/gitlynx-releases/-/issues)　·　[GitHub Issues](https://github.com/lcodehub-labs/gitlynx-releases/issues)
 
 请先搜索已有问题，选择一个平台提交即可。遇到 Bug 时，可以复制下面的模板。提出功能建议时，写下你想完成的任务和目前不方便的地方就好。
 
