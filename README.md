@@ -8,7 +8,8 @@
 
 <p align="center">
   <a href="https://cnb.cool/lcodehub/gitlynx/gitlynx-releases/-/releases"><strong>国内下载 · CNB</strong></a>　·　
-  <a href="https://github.com/1797899698/gitlynx-releases/releases/latest"><strong>GitHub 下载</strong></a>
+  <a href="https://github.com/1797899698/gitlynx-releases/releases/latest"><strong>GitHub 下载</strong></a>　·　
+  <a href="mailto:lcodehub@163.com?subject=GitLynx%20%E5%86%85%E6%B5%8B%E7%94%B3%E8%AF%B7"><strong>申请内测</strong></a>
 </p>
 
 在同一个窗口里打开多个仓库，沿着提交图追踪分支，选中两次提交查看差异。切回上一个标签时，可以接着刚才的位置继续看代码。
@@ -21,8 +22,8 @@
 
 1. **准备环境**　在 Windows x64 上安装 [Git for Windows](https://git-scm.com/install/windows)。打开终端运行 `git --version`，确认能看到版本号。如果系统缺少 [WebView2 运行时](https://developer.microsoft.com/microsoft-edge/webview2/)，请先安装。
 2. **下载安装包**　打开 [CNB 发布页](https://cnb.cool/lcodehub/gitlynx/gitlynx-releases/-/releases) 或 [GitHub 最新版](https://github.com/1797899698/gitlynx-releases/releases/latest)，展开最新版本的附件，下载文件名以 **`_x64-setup.exe`** 结尾的安装程序。手动安装只需这一个文件。
-3. **申请授权**　启动 GitLynx，复制激活页的「本机机器码」。按招募帖或邀请人提供的联系方式，将机器码私下发给内测负责人。申请时无需提供仓库信息。
-4. **离线激活**　收到授权码后，将它粘贴到「内测授权码」输入框并点击「激活」。授权到期日显示在窗口底栏。需要续期时，点击底栏的「续期」，通过原申请渠道联系。
+3. **申请授权**　启动 GitLynx，复制激活页的「本机机器码」。发邮件至 **[lcodehub@163.com](mailto:lcodehub@163.com?subject=GitLynx%20%E5%86%85%E6%B5%8B%E7%94%B3%E8%AF%B7)**，主题写「GitLynx 内测申请」，正文只需粘贴机器码。
+4. **离线激活**　收到授权码后，将它粘贴到「内测授权码」输入框并点击「激活」。授权到期日显示在窗口底栏。需要续期时，点击底栏的「续期」，复制机器码并[发送续期邮件](mailto:lcodehub@163.com?subject=GitLynx%20%E5%86%85%E6%B5%8B%E7%BB%AD%E6%9C%9F)。
 
 ## 第一次打开仓库
 
@@ -63,4 +64,4 @@ Windows 版本及 Git 版本（git --version）
 实际结果或脱敏后的错误提示
 ```
 
-公开前请检查文字和截图，隐藏机器码、授权码、密钥、仓库地址、本机路径和私有代码。涉及授权、续期或敏感信息，请通过原申请渠道私下联系。
+公开前请检查文字和截图，隐藏机器码、授权码、密钥、仓库地址、本机路径和私有代码。授权和续期问题请私下联系 [lcodehub@163.com](mailto:lcodehub@163.com)。
